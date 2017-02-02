@@ -1,8 +1,11 @@
 My Notes Day 2
-* Service Interactions 
-  * for monolithic the data transfer is within a process 
-      * per call overhead is very low
-      * Movement of data by reference 
-  * for call within services API 
-      * Call overhead can be high like tcp,http
-      *  Data moved by marshalling 
+
+Services interactions are cross process boundary
+
+Interactions in API 
+  * Call overhead can be high like tcp,http
+  *  Data moved by marshalling 
+Better idea from performance point of view is to make minimal coarser grained call with large list of data
+
+Handling errors in MS
+  * Think of timeouts (if you get a timeout from downstream system)
