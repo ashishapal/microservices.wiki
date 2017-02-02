@@ -24,3 +24,9 @@ Communication between services
 
 akka http://akka.io/ - for request/response for async
 microsoft similar project in halo project 
+
+for http -- use cache control.. with the etags capabilities (conditional get) 
+
+http2 book - https://www.gitbook.com/book/bagder/http2-explained/details 
+
+
