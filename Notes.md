@@ -5,6 +5,7 @@ Services interactions are cross process boundary
 Interactions in API 
   * Call overhead can be high like tcp,http
   * Data moved by marshalling 
+  * latency of the calls 
 Better idea from performance point of view is to make minimal coarser grained call with large list of data
 
 Handling errors in MS (http error code)
@@ -22,11 +23,13 @@ Communication between services
    * collaboration styles - Request/Response (initiate a request, expect response) & Event-based (things happened, things react)
    
 
-akka http://akka.io/ - for request/response for async
+[akka](http://akka.io/) - for request/response for async
 microsoft similar project in halo project 
 
 for http -- use cache control.. with the etags capabilities (conditional get) 
 
-http2 book - https://www.gitbook.com/book/bagder/http2-explained/details 
+[http2 book](https://www.gitbook.com/book/bagder/http2-explained/details) 
 
+in case of latency - think of async communication 
 
+choreography(loosely coupled pub sub nodel) vs Orchestration (tightly coupled)
