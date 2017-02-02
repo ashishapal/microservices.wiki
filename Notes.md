@@ -18,6 +18,9 @@ https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
 Communication between services
    * keep it simple in beginning (use synchronous communication - http)
-   * communication styles sync (block and wait), async, eventdriven 
+   * communication styles sync (block and wait), async (fire and forget) 
    * collaboration styles - Request/Response (initiate a request, expect response) & Event-based (things happened, things react)
-   *
+   
+
+akka http://akka.io/ - for request/response for async
+microsoft similar project in halo project 
