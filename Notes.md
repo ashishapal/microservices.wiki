@@ -7,10 +7,17 @@ Interactions in API
   * Data moved by marshalling 
 Better idea from performance point of view is to make minimal coarser grained call with large list of data
 
-Handling errors in MS
+Handling errors in MS (http error code)
   * Think of timeouts (if you get a timeout from downstream system)
   * Downstream outages
   * Difference between client (something needs to be corrected on our end - 5XX error types) and server errors (4XX error types) - use http error as they are widely supported
 
 all middleware proxies are able to handle http error out of box 
 
+https://en.wikipedia.org/wiki/List_of_HTTP_status_codes 
+
+Communication between services
+   * keep it simple in beginning (use synchronous communication - http)
+   * communication styles sync (block and wait), async, eventdriven 
+   * collaboration styles - Request/Response (initiate a request, expect response) & Event-based (things happened, things react)
+   *
