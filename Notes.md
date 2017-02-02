@@ -33,3 +33,5 @@ for http -- use cache control.. with the etags capabilities (conditional get)
 in case of latency - think of async communication 
 
 choreography(loosely coupled pub sub nodel) vs Orchestration (tightly coupled)
+
+book [enterprise integration pattern](http://www.enterpriseintegrationpatterns.com/gregor.html)
