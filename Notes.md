@@ -37,3 +37,5 @@ choreography(loosely coupled pub sub nodel) vs Orchestration (tightly coupled)
 book [enterprise integration pattern](http://www.enterpriseintegrationpatterns.com/gregor.html)
 
 book [Data intensive app](http://dataintensive.net/) the author of the book has good talks on how use kafka for high data intensive app
+
+tool for vm machine images [packer](https://www.packer.io/)
